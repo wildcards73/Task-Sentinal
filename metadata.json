@@ -1,0 +1,6 @@
+{
+  "name": "TaskSentinel - Process Watchdog & Auto-Termination Guard",
+  "description": "Real-time Windows process auditor comparing active processes against the Microsoft Known-Good Baseline with interactive and automated termination controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
